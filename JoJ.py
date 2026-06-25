@@ -4,7 +4,7 @@ import time
 
 # Screen setup
 wn = turtle.Screen()
-wn.title("🏃 Endless Runner")
+wn.title("🏃 Jump_Oi_Jump")
 wn.bgcolor("skyblue")
 wn.setup(width=800, height=400)
 wn.tracer(0)
